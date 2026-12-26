@@ -1,0 +1,30 @@
+{
+  "name": "BIDIRECTIONAL AI SIGN LANGUAGE TRANSLATOR",
+  "short_name": "BIDIRECTIONAL AI",
+  "description": "Bidirectional AI-powered sign language, text and speech translator.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1220",
+  "theme_color": "#0b1220",
+  "categories": [
+    "education",
+    "productivity",
+    "utilities"
+  ],
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

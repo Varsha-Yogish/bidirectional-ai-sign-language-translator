@@ -1,0 +1,45 @@
+BIDIRECTIONAL AI SIGN LANGUAGE TRANSLATOR
+START HERE - WEB, MOBILE PWA AND WINDOWS DESKTOP
+
+IMPORTANT FOLDER CHECK
+Open the folder where package.json is visible. The package.json file must be directly in the folder where you run npm. Do not run npm in a parent folder containing another nested project folder.
+
+WINDOWS LOCAL RUN
+1. Install Node.js 22 LTS (22.12 or later recommended).
+2. Extract this ZIP.
+3. Open the extracted project folder in VS Code. Confirm package.json is visible.
+4. Open Terminal > New Terminal and run:
+
+   node -v
+   npm -v
+   npm install
+   npm run dev
+
+5. Open the localhost URL printed by Vite (normally http://localhost:5173/).
+6. Allow camera access.
+
+NETLIFY WEB DEPLOYMENT
+1. Push this project folder to GitHub.
+2. Import the GitHub repository in Netlify.
+3. Build command: npm run build
+4. Publish directory: app-dist
+5. Deploy and use the HTTPS URL.
+
+MOBILE / DESKTOP PWA
+Open the deployed HTTPS site:
+- Android Chrome: Install app / Add to Home screen.
+- iPhone Safari: Share > Add to Home Screen.
+- Desktop Chrome/Edge: use the install icon/menu if offered.
+Camera requires HTTPS online; localhost is allowed for local development.
+
+WINDOWS DESKTOP INSTALLER
+From the project root after npm install, run:
+
+   npm run build:win
+
+Find the installer in the release folder.
+
+BUNDLED MODEL STATUS
+The bundled model contains 21 custom labels and 2,024 training samples. SEE YOU currently has 20 samples; most other labels have 100, and HELLO has 104. This is not proof of real-world accuracy. Test every gesture with fresh webcam samples before submission. NO uses two-hand samples in the bundled dataset. Static-pose recognition cannot reliably represent every movement-based sign.
+
+The vocabulary is custom demonstration content, not a verified official ISL dictionary. Language selection translates text/speech; it does not create separate gesture recognition systems.
